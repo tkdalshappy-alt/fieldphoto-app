@@ -1,0 +1,6 @@
+{
+ "versionCode": 6,
+ "versionName": "1.5.0",
+ "apk": "fieldphoto.apk",
+ "notes": "볼륨키 셔터(아래=촬영, 위=말하기) · 앱 안 자동 업데이트 · 회사 NAS(시놀로지) 자동 저장 · 말한 내용 녹음 파일 저장 · 휴지통 30일"
+}
