@@ -1,6 +1,6 @@
 {
- "versionCode": 7,
- "versionName": "1.6.0",
+ "versionCode": 8,
+ "versionName": "1.6.1",
  "apk": "fieldphoto.apk",
- "notes": "흰색 선택판·캡처뷰 · 접은 화면 촬영 버튼 정중앙 · 시설물별 사진첩(한글 hwpx, 회사 양식) 만들기 · Android 16 대응"
+ "notes": "손상물량표(엑셀, 회사 양식) 만들기 · 시설물별 사진첩(한글 hwpx) · 흰색 선택판 · 접은 화면 촬영 버튼 정중앙"
 }
