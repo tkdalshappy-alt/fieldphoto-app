@@ -1,6 +1,6 @@
 {
- "versionCode": 8,
- "versionName": "1.6.1",
+ "versionCode": 9,
+ "versionName": "1.7.0",
  "apk": "fieldphoto.apk",
- "notes": "손상물량표(엑셀, 회사 양식) 만들기 · 시설물별 사진첩(한글 hwpx) · 흰색 선택판 · 접은 화면 촬영 버튼 정중앙"
+ "notes": "상태평가 초안(2026 지침: 제방·수문·배수펌프장) · 손상물량표(엑셀) · 사진첩(한글 hwpx) · 흰색 선택판"
 }
