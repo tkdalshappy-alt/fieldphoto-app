@@ -1,6 +1,6 @@
 {
- "versionCode": 12,
- "versionName": "2.0.0",
+ "versionCode": 13,
+ "versionName": "2.1.0",
  "apk": "fieldphoto.apk",
- "notes": "GPS 위치 기록: 찍을 때 좌표 저장(사진 EXIF·기록) · 800x600 폴더에 _좌표.jpg 자동 생성 · 손상물량표 좌표 열 · 사진 위치 KML·엑셀"
+ "notes": "망도 GPS 자동 배치: 좌표 있는 사진 2장을 손으로 놓으면 나머지를 GPS로 자동 배치 · GPS 배치 지우기 · (2.0) 좌표 기록·_좌표.jpg·물량표 좌표 열·사진 위치 KML"
 }
