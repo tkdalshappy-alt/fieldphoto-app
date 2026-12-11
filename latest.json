@@ -1,6 +1,6 @@
 {
  "versionCode": 26,
  "versionName": "2.12.1",
- "apk": "https://raw.githubusercontent.com/tkdalshappy-alt/fieldphoto-app/main/fieldphoto.apk",
+ "apk": "fieldphoto.apk",
  "notes": "수문·배수문 단계평가 보완: 유입부/유출부 묶음, 암거 구간길이 비율 중요도, 문비 련별 개별시설, Ec 반올림을 실무 평가표와 일치시킴"
 }
