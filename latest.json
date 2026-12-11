@@ -1,6 +1,6 @@
 {
- "versionCode": 20,
- "versionName": "2.7.0",
+ "versionCode": 21,
+ "versionName": "2.8.0",
  "apk": "fieldphoto.apk",
- "notes": "교량 상태평가: 구조형식 구간·연장비로 본교 등급, 중대한 결함 반영 (2026 세부지침 3단계)"
+ "notes": "터널 상태평가: 쉬트별 결함점수·라이닝/터널 결함지수·주변상태·부대시설 가중치 (2026 세부지침)"
 }
