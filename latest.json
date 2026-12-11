@@ -1,6 +1,6 @@
 {
- "versionCode": 18,
- "versionName": "2.5.0",
+ "versionCode": 19,
+ "versionName": "2.6.0",
  "apk": "fieldphoto.apk",
- "notes": "새 시설물 12종(교량·터널·항만·댐 등) 상태평가 기준 추가 (2026 세부지침 기준)"
+ "notes": "교량 상태평가: 구조형식별 부재 가중치로 환산 결함도·등급 자동 계산 (2026 세부지침)"
 }
