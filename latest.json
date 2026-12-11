@@ -1,6 +1,6 @@
 {
- "versionCode": 25,
- "versionName": "2.12.0",
- "apk": "fieldphoto.apk",
- "notes": "시설물 전체 상태평가 추가: 공동구(결함지수 36·34점), 방음시설(방음터널 단면형상별 환산 결함도), 항만(잔교식 표본추출·중력식 조정계수 상태지수), 항만외곽시설 — 2026 세부지침, 엑셀 시트 포함"
+ "versionCode": 26,
+ "versionName": "2.12.1",
+ "apk": "https://raw.githubusercontent.com/tkdalshappy-alt/fieldphoto-app/main/fieldphoto.apk",
+ "notes": "수문·배수문 단계평가 보완: 유입부/유출부 묶음, 암거 구간길이 비율 중요도, 문비 련별 개별시설, Ec 반올림을 실무 평가표와 일치시킴"
 }
