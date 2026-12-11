@@ -1,6 +1,6 @@
 {
- "versionCode": 28,
- "versionName": "2.12.3",
+ "versionCode": 29,
+ "versionName": "2.12.4",
  "apk": "fieldphoto.apk",
- "notes": "절토사면 상태평가: 결함지수 소수 셋째 자리, 시설물은 구간 중 최저등급, 손상상태 d 이하(중대한 결함)면 f1 반영 (정선국토 23개소 결과와 일치)"
+ "notes": "건축물 상태평가 엑셀에 'SafetyMan 입력표' 시트 추가 — 건축물 상태평가 프로그램에 옮겨 넣을 층·부재별 손상 단계 개수"
 }
