@@ -1,6 +1,6 @@
 {
- "versionCode": 47,
- "versionName": "2.12.22",
+ "versionCode": 48,
+ "versionName": "2.12.23",
  "apk": "fieldphoto.apk",
- "notes": "지도 바탕(일반·브이월드·항공사진)이 큰 화면에서 안 뜨던 문제 수정"
+ "notes": "전차 지도 보기에서 지도와 사진 목록을 같이 표시(넓은 화면은 좌우, 좁은 화면은 위아래), '전체 보기'를 '처음 화면'으로"
 }
