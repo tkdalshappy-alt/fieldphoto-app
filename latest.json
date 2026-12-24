@@ -1,6 +1,6 @@
 {
- "versionCode": 46,
- "versionName": "2.12.21",
+ "versionCode": 47,
+ "versionName": "2.12.22",
  "apk": "fieldphoto.apk",
- "notes": "전체 화면 창(전차·재료시험·상태평가 등) 아래쪽 잘림 수정, 지도 글씨를 흰 바탕으로, 조건에 맞는 핀이 없으면 전체 핀 표시"
+ "notes": "지도 바탕(일반·브이월드·항공사진)이 큰 화면에서 안 뜨던 문제 수정"
 }
